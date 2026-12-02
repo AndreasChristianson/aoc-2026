@@ -1,7 +1,7 @@
 package strings
 
 import (
-	"aoc-2025/internal/ints"
+	"aoc-2026/internal/ints"
 )
 
 func IsPalindrome(input string) bool {

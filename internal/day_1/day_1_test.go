@@ -1,7 +1,7 @@
 package day_1
 
 import (
-	"aoc-2025/internal/disk_io"
+	"aoc-2026/internal/disk_io"
 	"testing"
 )
 
@@ -19,14 +19,14 @@ func TestPart1(t *testing.T) {
 			args: args{
 				lines: disk_io.ReadLines("example-input.txt"),
 			},
-			want: "3",
+			want: "?",
 		},
 		{
 			name: "actual",
 			args: args{
 				lines: disk_io.ReadLines("input.txt"),
 			},
-			want: "1086",
+			want: "?",
 		},
 	}
 	for _, tt := range tests {
@@ -52,21 +52,14 @@ func TestPart2(t *testing.T) {
 			args: args{
 				lines: disk_io.ReadLines("example-input.txt"),
 			},
-			want: "6",
-		},
-		{
-			name: "example2",
-			args: args{
-				lines: disk_io.ReadLines("example-2.txt"),
-			},
-			want: "6",
+			want: "?",
 		},
 		{
 			name: "actual",
 			args: args{
 				lines: disk_io.ReadLines("input.txt"),
 			},
-			want: "6268",
+			want: "?",
 		},
 	}
 	for _, tt := range tests {

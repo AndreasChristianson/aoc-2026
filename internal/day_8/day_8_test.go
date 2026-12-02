@@ -1,14 +1,13 @@
 package day_8
 
 import (
-	"aoc-2025/internal/disk_io"
+	"aoc-2026/internal/disk_io"
 	"testing"
 )
 
 func TestPart1(t *testing.T) {
 	type args struct {
-		lines           []string
-		connectionCount int
+		lines []string
 	}
 	tests := []struct {
 		name string
@@ -18,23 +17,21 @@ func TestPart1(t *testing.T) {
 		{
 			name: "example",
 			args: args{
-				lines:           disk_io.ReadLines("example-input.txt"),
-				connectionCount: 10,
+				lines: disk_io.ReadLines("example-input.txt"),
 			},
-			want: "40",
+			want: "?",
 		},
 		{
 			name: "actual",
 			args: args{
-				lines:           disk_io.ReadLines("input.txt"),
-				connectionCount: 1000,
+				lines: disk_io.ReadLines("input.txt"),
 			},
-			want: "52668",
+			want: "?",
 		},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			if got := part1(tt.args.lines, tt.args.connectionCount); got != tt.want {
+			if got := part1(tt.args.lines); got != tt.want {
 				t.Errorf("part1() = %v, want %v", got, tt.want)
 			}
 		})
@@ -55,14 +52,14 @@ func TestPart2(t *testing.T) {
 			args: args{
 				lines: disk_io.ReadLines("example-input.txt"),
 			},
-			want: "25272",
+			want: "?",
 		},
 		{
 			name: "actual",
 			args: args{
 				lines: disk_io.ReadLines("input.txt"),
 			},
-			want: "1474050600",
+			want: "?",
 		},
 	}
 	for _, tt := range tests {

@@ -1,4 +1,4 @@
-module aoc-2025
+module aoc-2026
 
 go 1.25.4
 

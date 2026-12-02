@@ -1,7 +1,7 @@
 package grid
 
 import (
-	"aoc-2025/internal/int_point/int_point_2d"
+	"aoc-2026/internal/int_point/int_point_2d"
 	"iter"
 	"slices"
 )
