@@ -41,11 +41,11 @@ func trySize(potentialSize int, runes []rune) bool {
 	for page := 0; page*potentialSize < len(runes); page++ {
 		for index := 0; page*potentialSize+index < len(runes) && index < potentialSize; index++ {
 			needed := runes[page*potentialSize+index]
-			current := potentialInstructions[index]
+			have := potentialInstructions[index]
 			if needed == '?' {
 				continue
 			}
-			if current != '?' && current != needed {
+			if have != '?' && have != needed {
 				return false
 			}
 			potentialInstructions[index] = needed
