@@ -17,16 +17,30 @@ func TestPart1(t *testing.T) {
 		{
 			name: "example",
 			args: args{
-				lines: disk_io.ReadLines("example-input.txt"),
+				lines: []string{"roygbv"},
 			},
-			want: "?",
+			want: "11",
+		},
+		{
+			name: "example-2",
+			args: args{
+				lines: []string{"vbgyor"},
+			},
+			want: "30",
+		},
+		{
+			name: "example-3",
+			args: args{
+				lines: []string{"vvvvvv"},
+			},
+			want: "35",
 		},
 		{
 			name: "actual",
 			args: args{
 				lines: disk_io.ReadLines("input.txt"),
 			},
-			want: "?",
+			want: "3958",
 		},
 	}
 	for _, tt := range tests {
@@ -50,16 +64,30 @@ func TestPart2(t *testing.T) {
 		{
 			name: "example",
 			args: args{
-				lines: disk_io.ReadLines("example-input.txt"),
+				lines: []string{"vrvbvg"},
 			},
-			want: "?",
+			want: "33",
+		},
+		{
+			name: "example-2",
+			args: args{
+				lines: []string{"groovyyoyo"},
+			},
+			want: "55",
+		},
+		{
+			name: "example-3",
+			args: args{
+				lines: []string{"roygbvroygbvroygbv"},
+			},
+			want: "103",
 		},
 		{
 			name: "actual",
 			args: args{
 				lines: disk_io.ReadLines("input.txt"),
 			},
-			want: "?",
+			want: "6511",
 		},
 	}
 	for _, tt := range tests {
