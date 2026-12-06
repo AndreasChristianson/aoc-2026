@@ -59,7 +59,7 @@ func TestPart2(t *testing.T) {
 			args: args{
 				lines: disk_io.ReadLines("input.txt"),
 			},
-			want: "?",
+			want: "1746",
 		},
 	}
 	for _, tt := range tests {
